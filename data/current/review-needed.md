@@ -1,13 +1,13 @@
 # Manual Review Needed
 
-Generated at: 2026-10-07T08:49:51.180Z
+Generated at: 2027-01-02T10:35:32.603Z
 
 ## Summary
 
-- Records needing review: 45
-- Low-confidence records: 23
-- Parser warnings: 74
-- Failed pages: 1
+- Records needing review: 34
+- Low-confidence records: 18
+- Parser warnings: 59
+- Failed pages: 15
 - Recent changes: 0
 
 ## Placement Records
@@ -25,7 +25,7 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Availability: not-specified
 - Reasons: low confidence; parser warnings; availability is not-specified
 - Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.; No application URL or contact email was detected.
-- Snippet: Voir les offres de formationProfessions médicales universitaires Pharmacien-ne Médecin Ecole de formation postgraduée médicale Formation continue Ecole doctorale: MD, MD-PhD Administration Apprentissages Formation continue Psycho-social Pré-grade: Master Stages Formations postgraduées de spécialiste Formation continue Soins Bachelor HES Apprentissage ASSC Stages dans la santé Formation continue Médico-technique et thérapeutique Diplômes et Bachelor Apprentissages Stages dans la santé Formations postgraduées de spécialiste Formation continue Logistique Apprentissages Formation continue Management et cadres Formation continue (ouvre une nouvelle fenêtre)SuivantPrécédentLe CHUV organise et disp
+- Snippet: Voir les offres de formationSoins Bachelor HES Apprentissage ASSC Stages dans la santé Formation continue Médico-technique et thérapeutique Diplômes et Bachelor Apprentissages Stages dans la santé Formations postgraduées de spécialiste Formation continue Logistique Apprentissages Formation continue Management et cadres Formation continue Professions médicales universitaires Pharmacien-ne Médecin Ecole de formation postgraduée médicale Formation continue Ecole doctorale: MD, MD-PhD Administration Apprentissages Formation continue Psycho-social Pré-grade: Master Stages Formations postgraduées de spécialiste Formation continue (ouvre une nouvelle fenêtre)SuivantPrécédentLe CHUV organise et disp
 
 ### Centre hospitalier universitaire vaudois (CHUV) / Not specified / ClinicalPlacement
 
@@ -40,7 +40,7 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Availability: not-specified
 - Reasons: low confidence; parser warnings; availability is not-specified
 - Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.; No application URL or contact email was detected.
-- Snippet: Voir les offres de formationProfessions médicales universitaires Pharmacien-ne Médecin Ecole de formation postgraduée médicale Formation continue Ecole doctorale: MD, MD-PhD Administration Apprentissages Formation continue Psycho-social Pré-grade: Master Stages Formations postgraduées de spécialiste Formation continue Soins Bachelor HES Apprentissage ASSC Stages dans la santé Formation continue Médico-technique et thérapeutique Diplômes et Bachelor Apprentissages Stages dans la santé Formations postgraduées de spécialiste Formation continue Logistique Apprentissages Formation continue Management et cadres Formation continue (ouvre une nouvelle fenêtre)SuivantPrécédentLe CHUV organise et disp
+- Snippet: Voir les offres de formationSoins Bachelor HES Apprentissage ASSC Stages dans la santé Formation continue Médico-technique et thérapeutique Diplômes et Bachelor Apprentissages Stages dans la santé Formations postgraduées de spécialiste Formation continue Logistique Apprentissages Formation continue Management et cadres Formation continue Professions médicales universitaires Pharmacien-ne Médecin Ecole de formation postgraduée médicale Formation continue Ecole doctorale: MD, MD-PhD Administration Apprentissages Formation continue Psycho-social Pré-grade: Master Stages Formations postgraduées de spécialiste Formation continue (ouvre une nouvelle fenêtre)SuivantPrécédentLe CHUV organise et disp
 
 ### Établissements hospitaliers du Nord vaudois (eHnv) / Not specified / Unknown
 
@@ -70,7 +70,7 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Availability: not-specified
 - Reasons: low confidence; parser warnings; availability is not-specified
 - Warnings: Generic parser output requires human review.; No explicit availability status was detected.; No application URL or contact email was detected.
-- Snippet: Urgences Patients et proches Admission/séjour Visites/accès/parkings Sortie Soutien des patients Nos médecins Ordre alphabétique Par spécialité Nos prestations Ordre alphabétique Thématiques Par site Carrières Offres d'emplois Apprentissage et stage Valeurs Formations ← Retour Professionnels Médecins traitants Evénements Programme de formation Documents utiles / en savoir + Personnel H-JU Programme de formation Le programme de formation 2026 est en ligne. Il s’articule autour de plusieurs axes forts : Collaboration Des formations transversales renforcent l’interprofessionnalité et le partage d’expériences : réanimation avancée, Pack qualité des soins et sécurité des patients, formations en r
+- Snippet: Urgences Patients et proches Admission/séjour Visites/accès/parkings Sortie Soutien des patients Nos médecins Ordre alphabétique Par spécialité Nos prestations Ordre alphabétique Thématiques Par site Carrières Offres d'emplois Apprentissage et stage Valeurs Formations ← Retour Professionnels Médecins traitants Evénements Programme de formation Documents utiles / en savoir + Personnel H-JU Programme de formation Le programme de formation 2027 est en ligne. Il s’articule autour de plusieurs axes forts : Collaboration Des formations transversales renforcent l’interprofessionnalité et le partage d’expériences : réanimation avancée, Pack qualité des soins et sécurité des patients, formations en r
 
 ### Hôpital du Valais (HVS) / Psychiatrie / ClinicalPlacement
 
@@ -190,7 +190,7 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Availability: not-specified
 - Reasons: low confidence; parser warnings; availability is not-specified
 - Warnings: KSB parser could not determine a department.; KSB page does not state explicit availability; no date was inferred.
-- Snippet: Unterassistenzen | Kantonsspital Baden. Erfahrung sammelnDas Wahlstudienjahr bietet eine Menge. Vielleicht hältst du im OP-Saal Haken und nähst Wunden oder behandelst eine Mittelohrentzündungen. Sicher ist: Du sammelst in deiner Unterassistenz-Stelle eine Menge Praxiserfahrung.Noch an der Uni?Das Pflegepraktikum kannst du sogar schon vor dem Studium bei uns absolvieren.Unterassistenz-StellenAnästhesieChirurgieGynäkologie & GeburtshilfeInnere MedizinInterdisziplinäres Notfallzentrum INZPädiatrieUrologieDas könnte dich auch interessierenPersonalwohnungenDeine Vorteile am KSBÄrzteschaftWar diese Seite hilfreich?
+- Snippet: Unterassistenzen | Kantonsspital Baden. Erfahrung sammelnWährend deiner Unterassistenz wirst du Teil unseres Spitalteams und sammelst wertvolle praktische Erfahrungen. Du begleitest medizinische Untersuchungen und Behandlungen, übernimmst erste Aufgaben und lernst den abwechslungsreichen Berufsalltag im Spital kennen.Noch vor dem Studium?Du möchtest bereits vor deinem Medizinstudium erste Erfahrungen im Spital sammeln? Entdecke unsere Praktikumsmöglichkeiten am KSB und lerne den Berufsalltag kennen.Unterassistenz-StellenAnästhesieChirurgieGynäkologie & GeburtshilfeInnere MedizinInterdisziplinäres Notfallzentrum INZPädiatrieUrologieDas könnte dich auch interessierenPersonalwohnungenDeine Vort
 
 ### Kantonsspital Baden (KSB) / Chirurgie / Unterassistenz
 
@@ -447,21 +447,6 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
 - Snippet: Die enge Verbindung zwischen Lehre und Forschung ermöglicht es, gewonnene und aktuelle Erkenntnisse direkt in die Praxis zu integrieren und trägt zur ständigen Weiterentwicklung der medizinischen Versorgung bei.So können Sie uns kontaktieren:041 205 48 32jmm@luks.chWar diese Seite hilfreich?JaNein
 
-### Réseau hospitalier neuchâtelois (RHNe) / Not specified / ClinicalPlacement
-
-- ID: `internet-rhne-unknown-clinicalplacement-2c380015d7ac`
-- Source ID: `rhne-neuchatel-formation`
-- Source URL: https://www.rhne.ch/espace-emploi/formation/formations-medicales
-- Confidence: low
-- Review status: needs-human-review
-- Source language: fr
-- Region: fr-CH
-- Extraction language: fr
-- Availability: not-specified
-- Reasons: low confidence; parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
-- Snippet: ESPACE PATIENT-E Modalités de mon séjour à venir Mon admission Mon séjour en maternité Ma sortie d’hôpital Aspects pratiques Facturation Aumônerie Mon enfant à l’hôpital Mon enfant à l’hôpital Aspects pratiques Gestion de la douleur et Kid’s friendly Sécurité de mes données DROITS ET DEVOIRS Droit à l'information et consentement Directives anticipées et représentation Obtenir mon dossier médical Secret professionnel et traitement de données Réclamations et doléances Mes devoirs Recherches cliniques Recherches cliniques Participer à la recherche Statistiques médicales et registres Mon dossier électronique Horaires visites Au sujet de ma consultation J’ai besoin d’un-e interprète Différents si
-
 ### Spital Uster / Not specified / Unknown
 
 - ID: `spital-uster-chirurgie-unterassistenten-pdf-unknown-unknown-2819d96665c8`
@@ -522,51 +507,6 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
 - Snippet: TelefonTelefon Für Ärzte Kontakt Jobs News / Events Internationale Patienten Blog DEEN FR DE ITAlle offenen Stellen Finden Sie Ihren Traumberuf bei unsBei Swiss Medical Network zum Greifen nah: Ob Pflege, Gastronomie oder Administration, wir bieten Ihnen spannende Aufgaben in einem motivierten und engagierten Umfeld.
 
-### Università della Svizzera italiana (USI), Facoltà di scienze biomediche / Not specified / ClinicalPlacement
-
-- ID: `biomedicina-unknown-clinicalplacement-154087f75ba9`
-- Source ID: `usi-biomed-faculty`
-- Source URL: https://www.biomed.usi.ch/it
-- Confidence: low
-- Review status: needs-human-review
-- Source language: it
-- Region: it-CH
-- Extraction language: it
-- Availability: not-specified
-- Reasons: low confidence; parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
-- Snippet: 2026 IOR PhD Program Lecture Series - Lecture of Nicola Segata, CIBIO Department of the University of Trento, IT Tutti gli eventi Calendario accademico Università della Svizzera italiana - USI La Facoltà di scienze biomediche dell’Università della Svizzera italiana La Facoltà di scienze biomediche dell’USI è nata nel 2014 con l’obiettivo di contribuire alla soluzione di un importante problema nazionale: la penuria di medici formati in Svizzera.
-
-### Università della Svizzera italiana (USI), Facoltà di scienze biomediche / Not specified / Unknown
-
-- ID: `usi-ch-unknown-unknown-2e4c85a4286c`
-- Source ID: `usi-biomed-master-medicine`
-- Source URL: https://www.usi.ch/en/education/master/medicine
-- Confidence: low
-- Review status: needs-human-review
-- Source language: en
-- Region: it-CH
-- Extraction language: en
-- Availability: not-specified
-- Reasons: low confidence; parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
-- Snippet: Skip to main content University Study at USI Research Innovation News & Events Who we are What we do Faculties and Institutes Organisation Partnerships Where to find us Practical information Work with us Contact us At a glance Key figures Foundations History Dies academicus Inaugural lectures Accolades Overview Rankings Students Graduates Education Academic mobility Research Staff Honorary Doctorate Honorary Member Medal Education Research Third mandate Sustainability Equal opportunities Annual report Innovation Cultural activities In the region Organisational structure Administration and services Official documents Libraries and archives Student Corporation Organisational chart University C
-
-### Universität Zürich (UZH), Medizinische Fakultät / Not specified / Wahlstudienjahr
-
-- ID: `uzh-unknown-wahlstudienjahr-4a72385481cd`
-- Source ID: `uzh-medizin-studium`
-- Source URL: https://www.med.uzh.ch/de/studium.html
-- Confidence: low
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: de
-- Availability: not-specified
-- Reasons: low confidence; parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
-- Snippet: Zum Inhalt springen Studium Weiterführende Informationen Studieninformationstage Die Informationstage geben einen Überblick über die Studienmöglichkeiten der Universität Zürich und helfen, die persönlich richtige Studienwahl zu treffen.
-
 ### Universitätsspital Basel (USB) / Not specified / Unterassistenz
 
 - ID: `medizinstudierende-unknown-unterassistenz-0d01166ec59a`
@@ -581,111 +521,6 @@ Generated at: 2026-10-07T08:49:51.180Z
 - Reasons: low confidence; parser warnings; availability is not-specified
 - Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
 - Snippet: Informationen für Medizin- studierende Wo wären Medizinstudis besser aufgehoben als in einem Spital?
-
-### Universitätsspital Zürich (USZ) / Anästhesiologie / Unterassistenz
-
-- ID: `universitatsspital-zurich-anesthesiology-unterassistenz-bbc088793b1a`
-- Source ID: `usz-zuerich-anaesthesiologie-medizinstudium`
-- Source URL: https://www.usz.ch/bildung/aerzte/medizinstudium/anaesthesiologie/
-- Confidence: high
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: unknown
-- Availability: fully-booked-until (2029-12)
-- Reasons: parser warnings; lead time is greater than 24 months
-- Warnings: usz parser found no application URL.
-- Snippet: Unterassistenzen Anästhesiologie – USZ. Unterassistenzen Anästhesiologie Wir bieten Unterassistentinnen und Unterassistenten die Möglichkeit, im Rahmen ihres Wahlstudien- bzw. Praktischen Jahrs bei uns am Institut für Anästhesiologie zu arbeiten. Fachgebiete Unterassistentinnen und Unterassistenten werden bei uns in folgenden anästhesiologischen Fachbereichen eingesetzt: Unfall-, Wiederherstellungs-, Plastische- und Handchirurgie Gynäkologie Urologie Augen-, ORL und Kieferchirurgie Dauer Ausländische Studierende: ausschliesslich 16 Wochen Schweizer Studierende: 2 Monate Famulaturen Die Klinik für Anästhesiologie bietet keine Famulaturen an. Freie Ausbildungsplätze Zur Zeit können wir nur die
-
-### Universitätsspital Zürich (USZ) / Chirurgie / Unterassistenz
-
-- ID: `universitatsspital-zurich-surgery-unterassistenz-a85f4377c788`
-- Source ID: `usz-zuerich-chirurgie-medizinstudium`
-- Source URL: https://www.usz.ch/bildung/aerzte/medizinstudium/chirurgie/
-- Confidence: high
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: unknown
-- Availability: fully-booked-until (2029-12)
-- Reasons: parser warnings; lead time is greater than 24 months
-- Warnings: usz parser found no application URL.
-- Snippet: Unterassistenzen Chirurgie – USZ. Unterassistenzen Chirurgie Wir bieten Unterassistentinnen und Unterassistenten die Möglichkeit, im Rahmen ihres Wahlstudien- bzw. Praktischen Jahrs in den aufgeführten chirurgischen Kliniken USZ und der Urologie USZ zu arbeiten. Fachgebiete Unser chirurgisches Unterassistenz-Curriculum für das Wahlstudienjahr bzw. Praktische Jahr ermöglicht Rotationen in diese Fachgebiete bzw. Kliniken: Unfallchirurgie Viszeralchirurgie Notfallmedizin Herz-Gefäss-Chirurgie Thoraxchirurgie Plastische Chirurgie und Handchirurgie Chirurgische Intensivmedizin Curriculum Allgemeinen Merkblatt zu Unterassistenzen Download 499 KB Curriculum Unterassistenz Chirurgie Download 61 KB C
-
-### Universitätsspital Zürich (USZ) / Frauenheilkunde / Unterassistenz
-
-- ID: `universitatsspital-zurich-gynecology-unterassistenz-ddbfc0f2fadf`
-- Source ID: `usz-zuerich-frauenheilkunde-medizinstudium`
-- Source URL: https://www.usz.ch/bildung/aerzte/medizinstudium/frauenheilkunde/
-- Confidence: medium
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: unknown
-- Availability: not-specified
-- Reasons: parser warnings; availability is not-specified
-- Warnings: usz page does not state explicit availability; no date was inferred.; usz parser found no application URL.
-- Snippet: Unterassistenzen Frauenheilkunde – USZ. Unterassistenzen Frauenheilkunde Die Frauenheilkunde am Universitätsspital Zürich bietet Ihnen einen umfassenden Einblick in das gesamte Spektrum der Gynäkologie und Geburtshilfe. Im Medizinbereich Frau–Kind arbeiten wir interdisziplinär, praxisnah und wissenschaftlich fundiert – ein ideales Umfeld für Ihre klinische Ausbildung im Wahlstudienjahr bzw. Praktischen Jahr. Ihre Einblicksbereiche Während Ihrer Unterassistenz gewinnen Sie tiefgehende Einblicke in drei zentrale Bereiche der Frauenheilkunde: Klinik für Gynäkologie Mitbetreuung von Patientinnen auf der Bettenstation Assistenz im Operationssaal bei gynäkologischen Eingriffen Teilnahme an Sprechs
-
-### Universitätsspital Zürich (USZ) / Innere Medizin / Unterassistenz
-
-- ID: `universitatsspital-zurich-internal-medicine-unterassistenz-30be2762a054`
-- Source ID: `usz-zuerich-medizin-medizinstudium`
-- Source URL: https://www.usz.ch/bildung/aerzte/medizinstudium/medizin/
-- Confidence: high
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: unknown
-- Availability: fully-booked-until (2027-01-11)
-- Reasons: parser warnings
-- Warnings: usz parser found no application URL.
-- Snippet: Unterassistenzen Medizin – USZ. Unterassistenzen Medizin Die Klinik und Poliklinik für Innere Medizin bietet zusammen mit den weiteren internistischen Kliniken am USZ ein strukturiertes internistisches Unterassistenz-Curriculum für das Wahlstudienjahr bzw. Praktische Jahr an. Sie rotieren 3 bis 4 Monate lang durch die ambulante und stationäre Innere Medizin, die Notfall-Station und weitere internistische Spezialkliniken. Voraussetzung für unsere Praktika ist mindestens das 9. Semester sowie die Herkunft aus einem EU-/EFTA Staat. Fachgebiete Innere Medizin Angiologie Endokrinologie Gastroenterologie und Hepatologie Hämatologie / Medizinische Onkologie und Hämatologie Infektiologie Kardiologie
-
-### Universitätsspital Zürich (USZ) / Radiologie / Unterassistenz
-
-- ID: `universitatsspital-zurich-radiology-unterassistenz-30ee75461a48`
-- Source ID: `usz-zuerich-radiologie-medizinstudium`
-- Source URL: https://www.usz.ch/bildung/aerzte/medizinstudium/radiologie/
-- Confidence: medium
-- Review status: needs-human-review
-- Source language: de
-- Region: de-CH
-- Extraction language: unknown
-- Availability: application-only
-- Reasons: parser warnings; availability is application-only
-- Warnings: usz page does not state explicit availability; no date was inferred.; usz parser found no application URL.
-- Snippet: Unterassistenzen Radiologie – USZ. Unterassistenzen Radiologie Wir bieten Unterassistenten und Unterassistentinnen die Möglichkeit, im Rahmen ihres Wahlstudien- bzw. Praktischen Jahrs bei uns am Institut für Diagnostische und Interventionelle Radiologie USZ zu arbeiten. Voraussetzung ist die Herkunft aus einem EU-/EFTA Staat. Dauer Sie können sich für 1 oder 3 Monate bewerben (Dauer ist jeweils vom Ersten bis Letzten des Monats); die Plätze sind begrenzt. Wir bieten keine 4-monatige Famulaturen an. Fachgebiete Ultraschall Befund Computertomographie Magnetresonanztomographie Interventionelle Radiologie Freie Ausbildungsplätze Bitte kontaktieren Sie andrea.bisculm@usz.ch wegen eines Ausbildung
-
-### Université de Genève (UNIGE), Faculté de médecine / Not specified / Unknown
-
-- ID: `unige-unknown-unknown-dcc038c510a5`
-- Source ID: `unige-medecine-enseignement`
-- Source URL: https://www.unige.ch/medecine/enseignement1
-- Confidence: low
-- Review status: needs-human-review
-- Source language: fr
-- Region: fr-CH
-- Extraction language: fr
-- Availability: not-specified
-- Reasons: low confidence; parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No department was detected.; No explicit availability status was detected.
-- Snippet: ENSEIGNEMENT ENSEIGNEMENT Rentrée académique 2026-2027 Contacts et liens Bachelor et Master en médecine humaine Bachelor et Master en médecine dentaire Bachelor en sciences biomédicales Master en neurosciences Master en santé globale Formations post-graduées
-
-### Université de Lausanne (UNIL), École de médecine / Urgences / ClinicalPlacement
-
-- ID: `fbm-unil-emergency-medicine-clinicalplacement-224dc08270b9`
-- Source ID: `unil-ecole-medecine-stages`
-- Source URL: https://www.unil.ch/fbm/fr/home/ressources/espaces/espace-interne-em.html
-- Confidence: medium
-- Review status: needs-human-review
-- Source language: fr
-- Region: fr-CH
-- Extraction language: fr
-- Availability: not-specified
-- Reasons: parser warnings; availability is not-specified
-- Warnings: Generic parser output requires human review.; No explicit availability status was detected.
-- Snippet: Publié le Santé Enseignement et Formation Le Pr Olivier Hugli reçoit le "Special Award for Outstanding Dedication in Practical Teaching" de la FBM À travers son investissement comme tuteur de très nombreux Travaux de Master, ainsi que son rôle de responsable de l'année de stage depuis 2019, le Pr Olivier Hugli, médecin chef au Service des urgences du CHUV, se distingue par son engagement auprès des étudiant·es en médecine, leur transmettant sa passion, tant pour la recherche que pour la clinique. Publié le Enseignement et Formation Santé
 
 ## Parser Warnings
 
@@ -719,8 +554,6 @@ Generated at: 2026-10-07T08:49:51.180Z
   Source: https://www.h-ju.ch/fr/Professionnels/Programme-de-formation/Programme-de-formation.html
 - `hopital-jura-formation` (generic): No medium-confidence record was extracted.
   Source: https://www.h-ju.ch/fr/Professionnels/Programme-de-formation/Programme-de-formation.html
-- `hopital-riviera-chablais-formation` (generic): Generic parser found no medical placement signal on https://www.hopitalrivierachablais.ch/jcms/hrc_12761/fr/404-page-not-found.
-  Source: https://www.hopitalrivierachablais.ch/jcms/hrc_12761/fr/404-page-not-found
 - `hopital-valais-formation` (generic): Generic parser output for https://www.hopitalduvalais.ch/formations-professionnels needs human review.
   Source: https://www.hopitalduvalais.ch/formations-professionnels
 - `hopital-valais-formation` (generic): No medium-confidence record was extracted.
@@ -765,10 +598,8 @@ Generated at: 2026-10-07T08:49:51.180Z
   Source: https://www.luks.ch/stellen-und-karriere/universitaere-lehre-und-forschung/universitaere-lehre/
 - `luks-luzern-universitaere-lehre` (generic): No medium-confidence record was extracted.
   Source: https://www.luks.ch/stellen-und-karriere/universitaere-lehre-und-forschung/universitaere-lehre/
-- `rhne-neuchatel-formation` (generic): Generic parser output for https://www.rhne.ch/espace-emploi/formation/formations-medicales needs human review.
-  Source: https://www.rhne.ch/espace-emploi/formation/formations-medicales
-- `rhne-neuchatel-formation` (generic): No medium-confidence record was extracted.
-  Source: https://www.rhne.ch/espace-emploi/formation/formations-medicales
+- `see-spital-karriere` (generic): Generic parser skipped likely irrelevant job page https://see-spital.ch/ueber-das-see-spital/karriere/.
+  Source: https://see-spital.ch/ueber-das-see-spital/karriere/
 - `solothurner-spitaeler-aerztliche-ausbildung` (generic): Generic parser found no medical placement signal on https://www.solothurnerspitaeler.ch/jobs-karriere.
   Source: https://www.solothurnerspitaeler.ch/jobs-karriere
 - `spitaeler-schaffhausen-aus-und-weiterbildung` (generic): Generic parser found no medical placement signal on https://www.spitaeler-sh.ch/karriere/aus-und-weiterbildung.
@@ -785,8 +616,6 @@ Generated at: 2026-10-07T08:49:51.180Z
   Source: https://www.spitaluster.ch/resources/Programm_Unterassistenten_ChirKlinik_kurz_pdf1.pdf
 - `spital-uster-chirurgie-unterassistenten-pdf` (generic): No medium-confidence record was extracted.
   Source: https://www.spitaluster.ch/resources/Programm_Unterassistenten_ChirKlinik_kurz_pdf1.pdf
-- `stadtspital-zuerich-karriere-ausbildung` (generic): Generic parser found no medical placement signal on https://www.stadt-zuerich.ch/stadtspital.
-  Source: https://www.stadt-zuerich.ch/stadtspital
 - `svar-appenzell-aus-und-weiterbildung` (generic): Generic parser found no medical placement signal on https://spitalverbund.ch/.
   Source: https://spitalverbund.ch/
 - `swimsa-exchanges` (generic): Generic parser found no medical placement signal on https://swimsa.ch/exchanges/.
@@ -803,56 +632,66 @@ Generated at: 2026-10-07T08:49:51.180Z
   Source: https://www.swissmedical.net/it/carriera
 - `swiss-medical-network-it-carriera` (generic): No medium-confidence record was extracted.
   Source: https://www.swissmedical.net/it/carriera
-- `unibas-medizin-studium` (generic): Generic parser skipped likely irrelevant job page https://medizin.unibas.ch/de/.
-  Source: https://medizin.unibas.ch/de/
 - `unibe-medizin-studium` (generic): Generic parser found no medical placement signal on https://www.medizin.unibe.ch/studium/index_ger.html.
   Source: https://www.medizin.unibe.ch/studium/index_ger.html
-- `unige-medecine-enseignement` (generic): Generic parser output for https://www.unige.ch/medecine/enseignement1 needs human review.
-  Source: https://www.unige.ch/medecine/enseignement1
-- `unige-medecine-enseignement` (generic): No medium-confidence record was extracted.
-  Source: https://www.unige.ch/medecine/enseignement1
-- `unil-ecole-medecine-stages` (generic): Generic parser output for https://www.unil.ch/fbm/fr/home/ressources/espaces/espace-interne-em.html needs human review.
-  Source: https://www.unil.ch/fbm/fr/home/ressources/espaces/espace-interne-em.html
+- `unige-medecine-enseignement` (generic): Generic parser found no medical placement signal on https://www.unige.ch/medecine/fr/enseignement/.
+  Source: https://www.unige.ch/medecine/fr/enseignement/
 - `usb-basel-career-education` (generic): Generic parser output for https://www.unispital-basel.ch/lernen-studieren/maturanden-und-angehende-studierende/medizinstudierende needs human review.
   Source: https://www.unispital-basel.ch/lernen-studieren/maturanden-und-angehende-studierende/medizinstudierende
 - `usb-basel-career-education` (generic): No medium-confidence record was extracted.
   Source: https://www.unispital-basel.ch/lernen-studieren/maturanden-und-angehende-studierende/medizinstudierende
-- `usi-biomed-faculty` (generic): Generic parser output for https://www.biomed.usi.ch/it needs human review.
-  Source: https://www.biomed.usi.ch/it
-- `usi-biomed-faculty` (generic): No medium-confidence record was extracted.
-  Source: https://www.biomed.usi.ch/it
-- `usi-biomed-master-medicine` (generic): Generic parser output for https://www.usi.ch/en/education/master/medicine needs human review.
-  Source: https://www.usi.ch/en/education/master/medicine
-- `usi-biomed-master-medicine` (generic): No medium-confidence record was extracted.
-  Source: https://www.usi.ch/en/education/master/medicine
-- `usz-zuerich-frauenheilkunde-medizinstudium` (usz): usz parser output for https://www.usz.ch/bildung/aerzte/medizinstudium/frauenheilkunde/ needs human review.
-  Source: https://www.usz.ch/bildung/aerzte/medizinstudium/frauenheilkunde/
-- `usz-zuerich-medizinstudium-overview` (usz): usz parser found no placement section on https://www.usz.ch/bildung/aerzte/medizinstudium/.
-  Source: https://www.usz.ch/bildung/aerzte/medizinstudium/
-- `usz-zuerich-radiologie-medizinstudium` (usz): usz parser output for https://www.usz.ch/bildung/aerzte/medizinstudium/radiologie/ needs human review.
-  Source: https://www.usz.ch/bildung/aerzte/medizinstudium/radiologie/
-- `uzh-medizin-studium` (generic): Generic parser output for https://www.med.uzh.ch/de/studium.html needs human review.
-  Source: https://www.med.uzh.ch/de/studium.html
-- `uzh-medizin-studium` (generic): No medium-confidence record was extracted.
-  Source: https://www.med.uzh.ch/de/studium.html
-- `zuger-kantonsspital-ausbildung` (generic): Generic parser found no medical placement signal on https://www.zgks.ch/jobs-karriere/ihr-arbeitgeber.
-  Source: https://www.zgks.ch/jobs-karriere/ihr-arbeitgeber
+- `zuger-kantonsspital-ausbildung` (generic): Generic parser skipped likely irrelevant job page https://www.zgks.ch/jobs-und-karriere/das-zgks-als-arbeitgeber.
+  Source: https://www.zgks.ch/jobs-und-karriere/das-zgks-als-arbeitgeber
 ## Lead Time Warnings
 
-- `leadtime-summary-a0fc5ffb997c` (historical-observed, low)
-  Warnings: Estimated recommendation is based on fewer than 3 observations.
-  Label: Estimated lead time is low confidence and should not be treated as fact.
-- `leadtime-summary-c476ffe11154` (historical-observed, low)
-  Warnings: Estimated recommendation is based on fewer than 3 observations.
-  Label: Estimated lead time is low confidence and should not be treated as fact.
-- `leadtime-summary-cd399a0e28b7` (historical-observed, low)
-  Warnings: Estimated recommendation is based on fewer than 3 observations.
-  Label: Estimated lead time is low confidence and should not be treated as fact.
+No lead-time summary warnings.
 ## Failed Pages
 
-- `see-spital-karriere`: fetch failed
+- `hopital-riviera-chablais-formation`: fetch failed
   Status: unknown
-  URL: https://www.see-spital.ch/karriere
+  URL: https://www.hopitalrivierachablais.ch/formation
+- `rhne-neuchatel-formation`: fetch failed
+  Status: unknown
+  URL: https://www.rhne.ch/espace-emploi/formation/formations-medicales
+- `stadtspital-zuerich-karriere-ausbildung`: fetch failed
+  Status: unknown
+  URL: https://www.stadt-zuerich.ch/stadtspital
+- `unibas-medizin-studium`: fetch failed
+  Status: unknown
+  URL: https://medizin.unibas.ch/de/
+- `unil-ecole-medecine-stages`: HTTP 404 Not Found
+  Status: 404
+  URL: https://www2.unil.ch/ecoledemedecine/fr/home/menuinst/enseignement/stages.html
+- `usi-biomed-faculty`: HTTP 403 Forbidden
+  Status: 403
+  URL: https://www.biomed.usi.ch/it
+- `usi-biomed-master-medicine`: HTTP 403 Forbidden
+  Status: 403
+  URL: https://www.usi.ch/en/education/master/medicine
+- `usz-zuerich-anaesthesiologie-medizinstudium`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/anaesthesiologie/
+- `usz-zuerich-chirurgie-medizinstudium`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/chirurgie/
+- `usz-zuerich-frauenheilkunde-medizinstudium`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/frauenheilkunde/
+- `usz-zuerich-medizin-medizinstudium`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/medizin/
+- `usz-zuerich-medizinstudium-overview`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/
+- `usz-zuerich-neuroradiologie-unterassistenzen-famulatur`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/unterassistenzen-famulatur-der-klinik-fuer-neuroradiologie/
+- `usz-zuerich-radiologie-medizinstudium`: HTTP 500 Internal Server Error
+  Status: 500
+  URL: https://www.usz.ch/bildung/aerzte/medizinstudium/radiologie/
+- `uzh-medizin-studium`: fetch failed
+  Status: unknown
+  URL: https://www.med.uzh.ch/de/Medizinstudium.html
 ## Changed Pages
 
 No recent changes.
